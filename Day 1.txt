@@ -1,0 +1,32 @@
+1] Source/Version Control
+    - Change - What, Who, When
+    - Svn (almost zero use), 
+      TFS (almost zero use), 
+      Git (Very populer in this time), 
+ #how  to download Git
+ -go to the browser
+ -search "git for window" and click it first website
+ - download the git and install
+
+how to initialized folder/file inside that folder in git
+ -
+
+
+ 
+-IMP CMD ( Use CMD or Terminal or Powershell or Git Bash)
+  -git init (INITALIZED A FOLDER AS GIT REPOSITORY)
+  -git status  (check status)
+Any change ( File add, delete , text content change) in that folder (git repo)
+  -git add. (to track)
+  -git commit -m  (Short which describe the change)
+  -git config (WHO part)
+  -git config user.email /git config user.email "abc@gmail.com" (to check who change/ to add email )
+  -git config user.name /git config user.name "Naruto" (to check name / to add name)
+  -git config user.name or email --global " Naruto" ( to add global name and email )
+
+
+
+
+- Git Hub
+- Web Basics
+- Static Site
