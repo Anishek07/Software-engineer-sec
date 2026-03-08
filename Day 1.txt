@@ -31,3 +31,6 @@ Any change ( File add, delete , text content change) in that folder (git repo)
 - Git Hub
 - Web Basics
 - Static Site
+Class Work 
+ -Add Fwu.txt, fwu.png to repo
+ -commit both files individually
