@@ -23,6 +23,7 @@ Any change ( File add, delete , text content change) in that folder (git repo)
   -git config user.email /git config user.email "abc@gmail.com" (to check who change/ to add email )
   -git config user.name /git config user.name "Naruto" (to check name / to add name)
   -git config user.name or email --global " Naruto" ( to add global name and email )
+  -git log (to check History)
 
 
 
